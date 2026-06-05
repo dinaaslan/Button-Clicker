@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dojonary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <div class="nav">
+        <h1 class="nav-title">Dojonary</h1>
+        <input type="search" class="search-bar" placeholder="Search">
+        <button onclick= "changeLogin (this)" class="btn">Login</button>
+    </div>
+    <div class="container">
+        <div class="flex fd-column">
+            <div class="ninja-card">
+                <div class="section">
+                    <div class="ninja">ninja</div>
+                    <div class="noun">noun</div>
+                    <div class="plural">Plural: <em>ninjas</em></div>
+                    <button onclick="alert ('Ninja was liked')" class="likes">13 likes</button>
+                </div>
+                <p class="definition">A practitioner skilled in the <a href="j">Japanese</a> art of<a href="n">ninjutsu</a></p>
+        </div>
+        <div class="ninja-card">
+            <div>
+                <div class="ninja">ninja</div>
+                <div class="noun">noun</div>
+                <div class="plural">Plural: <em>ninjas</em></div>
+                <button onclick="alert ('Ninja was liked')" class="likes">37 likes</button>
+            </div>
+                <p class="definition">A<a href="r">programmer</a>who breaks down problems with <a href="z">zen</a>-like focus</p>
+        </div>
+    </div>
+    <div class="column your-definition">
+            <p class="you">Dojonary is defined by YOU</p>
+            <button onclick="removeButton (this)" class="add-definition">Add Definition</button>
+    </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

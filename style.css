@@ -1,0 +1,84 @@
+.nav{
+    background-color:#cccccc;
+    color: black;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: sans-serif;
+}
+.nav-title{
+    font-size: 50px;
+    margin: 10px;
+}
+.search-bar{
+    width: 300px;
+    height: 30px;
+}
+.btn{
+    color: white;
+    background-color:#2b77e4;
+    box-shadow: 3px 3px black;
+    height: 30px;
+    width: 60px;
+    margin: 10px;
+}
+.container{
+    display: flex;
+    padding: 20px 0px;
+    justify-content: center;
+    gap:20px;
+}
+
+.ninja-card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 150px;
+    padding: 20px;
+    border: 3px solid black;
+    font-size: 20px;
+    gap: 60px;
+}
+.ninja{
+    font-size: 50px;
+}
+.noun{
+    font-style: italic;
+}
+a {
+    margin-right: 5px;
+    margin-left: 5px;
+}
+.likes{
+    background-color:#fed966;
+    box-shadow: 3px 3px black;
+    height: 30px;
+    width: 100px;
+}
+
+.flex{
+    display: flex;
+    gap: 20px;
+}
+.fd-column{
+    flex-direction: column;
+}
+.your-definition{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    height: 150px;
+    padding: 20px;
+    margin-right: 30px;
+    border: 3px solid black;
+    font-size: 20px;
+}
+.add-definition{
+    background-color: #92c47d;
+    box-shadow: 3px 3px black;
+    width: 150px;
+    height: 30px;
+}
